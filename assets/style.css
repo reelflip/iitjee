@@ -1,0 +1,9 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f6f8fb;color:#222}
+.container{max-width:820px;margin:30px auto;padding:20px;background:#fff;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+input,textarea,select{display:block;width:100%;padding:8px;margin:6px 0;border:1px solid #ccc;border-radius:4px}
+button{padding:8px 14px;border:none;background:#2b7aee;color:#fff;border-radius:4px;cursor:pointer}
+a{color:#2b7aee}
+.qblock{border:1px dashed #ddd;padding:8px;margin:8px 0}
+.success{color:green}
+.error{color:red}
+table{width:100%;border-collapse:collapse}
